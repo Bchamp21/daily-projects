@@ -49,5 +49,6 @@ Small end-to-end builds, one per day, rotating:
 | 41 | AI | [`day-41-ai-chunking-benchmark`](./day-41-ai-chunking-benchmark) — chunking strategy benchmark for RAG: fixed+overlap vs sentence packing vs recursive splitter, TF-IDF or Ollama embeddings, hit@k / MRR / context-chars cost, pick-best gate |
 | 42 | Python | [`day-42-python-layered-config`](./day-42-python-layered-config) — layered, typed config loader: defaults < TOML < env < CLI, type coercion, choices/range checks, all errors at once, secrets banned from files and masked, source of each value |
 | 43 | DE | [`day-43-de-streaming-ohlc-watermark`](./day-43-de-streaming-ohlc-watermark) — streaming 1-minute OHLC bars + VWAP with a 30s watermark: late/duplicate/out-of-order ticks, append mode emits each bar once, bounded state; PySpark Structured Streaming job for Databricks |
+| 44 | AI | [`day-44-ai-news-sentiment-abstain`](./day-44-ai-news-sentiment-abstain) — stock-news sentiment classifier: TF-IDF kNN dynamic few-shot prompt, Ollama with baseline fallback, label validation + 1 retry, confidence score, abstain gate (needs_review), coverage-vs-accuracy threshold pick |
 
 Each day has code, tests, and a short README with a diagram.
