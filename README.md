@@ -50,5 +50,6 @@ Small end-to-end builds, one per day, rotating:
 | 42 | Python | [`day-42-python-layered-config`](./day-42-python-layered-config) — layered, typed config loader: defaults < TOML < env < CLI, type coercion, choices/range checks, all errors at once, secrets banned from files and masked, source of each value |
 | 43 | DE | [`day-43-de-streaming-ohlc-watermark`](./day-43-de-streaming-ohlc-watermark) — streaming 1-minute OHLC bars + VWAP with a 30s watermark: late/duplicate/out-of-order ticks, append mode emits each bar once, bounded state; PySpark Structured Streaming job for Databricks |
 | 44 | AI | [`day-44-ai-news-sentiment-abstain`](./day-44-ai-news-sentiment-abstain) — stock-news sentiment classifier: TF-IDF kNN dynamic few-shot prompt, Ollama with baseline fallback, label validation + 1 retry, confidence score, abstain gate (needs_review), coverage-vs-accuracy threshold pick |
+| 45 | Python | [`day-45-python-structured-logging`](./day-45-python-structured-logging) — structured JSON logging: run_id via contextvars (safe across asyncio), step timing + ok/error status, secret redaction (keys, inline, URL creds), log report CLI with errors and p50/p95 per step, exit 1 on failure |
 
 Each day has code, tests, and a short README with a diagram.
