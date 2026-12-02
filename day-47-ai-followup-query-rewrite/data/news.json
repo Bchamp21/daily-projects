@@ -1,0 +1,98 @@
+[
+ {
+  "id": "n01",
+  "ticker": "AAPL",
+  "topic": "earnings",
+  "text": "Apple Q4 earnings beat estimates as iPhone revenue rose 6 percent and services hit a record."
+ },
+ {
+  "id": "n02",
+  "ticker": "AAPL",
+  "topic": "dividend",
+  "text": "Apple raised its quarterly dividend by 4 percent and added 90 billion dollars to buybacks."
+ },
+ {
+  "id": "n03",
+  "ticker": "AAPL",
+  "topic": "ceo",
+  "text": "Apple CEO Tim Cook said the company will expand manufacturing in India next year."
+ },
+ {
+  "id": "n04",
+  "ticker": "AAPL",
+  "topic": "lawsuit",
+  "text": "Apple faces an antitrust lawsuit from the Justice Department over App Store rules."
+ },
+ {
+  "id": "n05",
+  "ticker": "MSFT",
+  "topic": "earnings",
+  "text": "Microsoft quarterly earnings topped forecasts on strong Azure cloud growth of 29 percent."
+ },
+ {
+  "id": "n06",
+  "ticker": "MSFT",
+  "topic": "dividend",
+  "text": "Microsoft increased its dividend 10 percent, its twentieth straight annual raise."
+ },
+ {
+  "id": "n07",
+  "ticker": "MSFT",
+  "topic": "ceo",
+  "text": "Microsoft CEO Satya Nadella said AI copilots are now used by most Fortune 500 firms."
+ },
+ {
+  "id": "n08",
+  "ticker": "MSFT",
+  "topic": "lawsuit",
+  "text": "Microsoft settled a cloud licensing lawsuit with European regulators."
+ },
+ {
+  "id": "n09",
+  "ticker": "NVDA",
+  "topic": "earnings",
+  "text": "Nvidia earnings crushed expectations as data center GPU sales doubled year over year."
+ },
+ {
+  "id": "n10",
+  "ticker": "NVDA",
+  "topic": "dividend",
+  "text": "Nvidia kept its tiny dividend unchanged at one cent per share."
+ },
+ {
+  "id": "n11",
+  "ticker": "NVDA",
+  "topic": "ceo",
+  "text": "Nvidia CEO Jensen Huang unveiled a new Blackwell chip roadmap at the keynote."
+ },
+ {
+  "id": "n12",
+  "ticker": "NVDA",
+  "topic": "lawsuit",
+  "text": "Nvidia is named in a shareholder lawsuit over crypto mining revenue disclosure."
+ },
+ {
+  "id": "n13",
+  "ticker": "TSLA",
+  "topic": "earnings",
+  "text": "Tesla earnings missed estimates as car margins fell after price cuts."
+ },
+ {
+  "id": "n14",
+  "ticker": "TSLA",
+  "topic": "dividend",
+  "text": "Tesla does not pay a dividend and says it will reinvest cash in factories."
+ },
+ {
+  "id": "n15",
+  "ticker": "TSLA",
+  "topic": "ceo",
+  "text": "Tesla CEO Elon Musk promised a robotaxi launch in Austin by summer."
+ },
+ {
+  "id": "n16",
+  "ticker": "TSLA",
+  "topic": "lawsuit",
+  "text": "Tesla faces a lawsuit alleging Autopilot safety claims misled buyers."
+ }
+]

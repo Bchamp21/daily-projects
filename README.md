@@ -52,5 +52,6 @@ Small end-to-end builds, one per day, rotating:
 | 44 | AI | [`day-44-ai-news-sentiment-abstain`](./day-44-ai-news-sentiment-abstain) — stock-news sentiment classifier: TF-IDF kNN dynamic few-shot prompt, Ollama with baseline fallback, label validation + 1 retry, confidence score, abstain gate (needs_review), coverage-vs-accuracy threshold pick |
 | 45 | Python | [`day-45-python-structured-logging`](./day-45-python-structured-logging) — structured JSON logging: run_id via contextvars (safe across asyncio), step timing + ok/error status, secret redaction (keys, inline, URL creds), log report CLI with errors and p50/p95 per step, exit 1 on failure |
 | 46 | DE | [`day-46-de-idempotent-backfill`](./day-46-de-idempotent-backfill) — idempotent, resumable Gold backfill: per-day partition overwrite in one transaction (Delta replaceWhere), checkpoint log skips done days after a crash, atomic rollback, force/continue-on-error modes; PySpark job for Databricks |
+| 47 | AI | [`day-47-ai-followup-query-rewrite`](./day-47-ai-followup-query-rewrite) — follow-up question rewriting for chat RAG: chat memory (last company + topic), Ollama rewrite with validator (one line, same company) and rule fallback, TF-IDF retrieval with abstain, eval raw vs rewritten (hit@1 0.46 → 1.00) |
 
 Each day has code, tests, and a short README with a diagram.

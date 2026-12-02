@@ -1,0 +1,74 @@
+[
+ {
+  "name": "apple then dividend then msft",
+  "turns": [
+   {
+    "q": "How did Apple do on earnings?",
+    "gold": "n01"
+   },
+   {
+    "q": "Did it raise the dividend?",
+    "gold": "n02"
+   },
+   {
+    "q": "What about Microsoft?",
+    "gold": "n06"
+   },
+   {
+    "q": "And who is their CEO saying what?",
+    "gold": "n07"
+   }
+  ]
+ },
+ {
+  "name": "nvidia chain",
+  "turns": [
+   {
+    "q": "Any news on Nvidia's CEO?",
+    "gold": "n11"
+   },
+   {
+    "q": "Is the company in a lawsuit?",
+    "gold": "n12"
+   },
+   {
+    "q": "How about Tesla?",
+    "gold": "n16"
+   },
+   {
+    "q": "Do they pay a dividend?",
+    "gold": "n14"
+   }
+  ]
+ },
+ {
+  "name": "ticker symbols",
+  "turns": [
+   {
+    "q": "TSLA earnings results?",
+    "gold": "n13"
+   },
+   {
+    "q": "and NVDA?",
+    "gold": "n09"
+   },
+   {
+    "q": "what did its chief executive announce?",
+    "gold": "n11"
+   }
+  ]
+ },
+ {
+  "name": "standalone stays",
+  "turns": [
+   {
+    "q": "Microsoft Azure cloud growth in earnings",
+    "gold": "n05"
+   },
+   {
+    "q": "Apple antitrust lawsuit App Store",
+    "gold": "n04"
+   }
+  ]
+ }
+]

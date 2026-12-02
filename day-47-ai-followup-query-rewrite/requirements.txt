@@ -1,0 +1,2 @@
+pytest>=7
+# no other deps: Ollama is called with stdlib urllib (optional; falls back to rules when not reachable)
