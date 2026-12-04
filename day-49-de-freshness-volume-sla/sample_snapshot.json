@@ -1,0 +1,81 @@
+{
+  "now": "2026-12-03T18:00:00",
+  "slas": [
+    {
+      "name": "market.bronze.ticks",
+      "max_lag_minutes": 30,
+      "min_rows": 1000
+    },
+    {
+      "name": "market.silver.ticks",
+      "max_lag_minutes": 60,
+      "min_rows": 1000,
+      "depends_on": [
+        "market.bronze.ticks"
+      ]
+    },
+    {
+      "name": "market.gold.daily_bars",
+      "max_lag_minutes": 120,
+      "min_rows": 5,
+      "depends_on": [
+        "market.silver.ticks"
+      ]
+    },
+    {
+      "name": "market.gold.news_sentiment",
+      "max_lag_minutes": 240,
+      "min_rows": 1
+    }
+  ],
+  "stats": {
+    "market.bronze.ticks": {
+      "last_commit": "2026-12-03T16:40:00",
+      "rows_today": 51000,
+      "history": [
+        50000,
+        49800,
+        51200,
+        50500,
+        49900,
+        50300
+      ]
+    },
+    "market.silver.ticks": {
+      "last_commit": "2026-12-03T16:10:00",
+      "rows_today": 50800,
+      "history": [
+        49900,
+        49700,
+        51000,
+        50400,
+        49800,
+        50200
+      ]
+    },
+    "market.gold.daily_bars": {
+      "last_commit": "2026-12-03T15:00:00",
+      "rows_today": 5,
+      "history": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "market.gold.news_sentiment": {
+      "last_commit": "2026-12-03T17:30:00",
+      "rows_today": 3,
+      "history": [
+        40,
+        38,
+        45,
+        41,
+        39,
+        42
+      ]
+    }
+  }
+}
