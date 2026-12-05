@@ -1,0 +1,26 @@
+[
+ {
+  "query": "apple iphone earnings",
+  "relevant": [
+   "aapl-earnings",
+   "aapl-ai",
+   "aapl-buyback"
+  ]
+ },
+ {
+  "query": "nvidia chip earnings",
+  "relevant": [
+   "nvda-earnings",
+   "nvda-export"
+  ]
+ },
+ {
+  "query": "apple stock news",
+  "relevant": [
+   "aapl-earnings",
+   "aapl-buyback",
+   "aapl-eu-fine",
+   "aapl-ai"
+  ]
+ }
+]

@@ -57,3 +57,4 @@ Small end-to-end builds, one per day, rotating:
 | 49 | DE | [`day-49-de-freshness-volume-sla`](./day-49-de-freshness-volume-sla) — freshness + volume SLA monitor for Bronze/Silver/Gold: last Delta commit lag vs SLA, median/MAD robust z-score row-count anomalies, upstream-first checks (BLOCKED_UPSTREAM = one root-cause alert), results to market.ops.sla_checks, exit 2 fails the job |
 
 Each day has code, tests, and a short README with a diagram.
+- [day-50-ai-mmr-diverse-retrieval](day-50-ai-mmr-diverse-retrieval): MMR diverse retrieval + duplicate collapse for stock news

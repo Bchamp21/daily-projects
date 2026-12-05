@@ -1,0 +1,74 @@
+[
+ {
+  "id": "n1",
+  "story": "aapl-earnings",
+  "ticker": "AAPL",
+  "text": "Apple beats quarterly earnings estimates on strong iPhone sales"
+ },
+ {
+  "id": "n2",
+  "story": "aapl-earnings",
+  "ticker": "AAPL",
+  "text": "Apple quarterly earnings beat estimates as iPhone sales stay strong"
+ },
+ {
+  "id": "n3",
+  "story": "aapl-earnings",
+  "ticker": "AAPL",
+  "text": "Strong iPhone sales lift Apple to quarterly earnings beat over estimates"
+ },
+ {
+  "id": "n4",
+  "story": "aapl-buyback",
+  "ticker": "AAPL",
+  "text": "Apple announces 90 billion dollar share buyback and raises dividend after earnings"
+ },
+ {
+  "id": "n5",
+  "story": "aapl-eu-fine",
+  "ticker": "AAPL",
+  "text": "EU fines Apple over App Store rules for music streaming apps"
+ },
+ {
+  "id": "n6",
+  "story": "aapl-ai",
+  "ticker": "AAPL",
+  "text": "Apple unveils new AI features for iPhone at developer conference"
+ },
+ {
+  "id": "n7",
+  "story": "nvda-earnings",
+  "ticker": "NVDA",
+  "text": "Nvidia earnings beat estimates on data center chip demand"
+ },
+ {
+  "id": "n8",
+  "story": "nvda-earnings",
+  "ticker": "NVDA",
+  "text": "Data center chip demand drives Nvidia earnings beat over estimates"
+ },
+ {
+  "id": "n9",
+  "story": "nvda-export",
+  "ticker": "NVDA",
+  "text": "US tightens chip export rules hitting Nvidia sales to China"
+ },
+ {
+  "id": "n10",
+  "story": "msft-cloud",
+  "ticker": "MSFT",
+  "text": "Microsoft cloud revenue grows as Azure AI demand rises"
+ },
+ {
+  "id": "n11",
+  "story": "fed-rates",
+  "ticker": "MACRO",
+  "text": "Fed holds rates steady and signals two cuts this year"
+ },
+ {
+  "id": "n12",
+  "story": "tsla-deliveries",
+  "ticker": "TSLA",
+  "text": "Tesla deliveries fall short of estimates as demand cools"
+ }
+]
