@@ -55,6 +55,7 @@ Small end-to-end builds, one per day, rotating:
 | 47 | AI | [`day-47-ai-followup-query-rewrite`](./day-47-ai-followup-query-rewrite) — follow-up question rewriting for chat RAG: chat memory (last company + topic), Ollama rewrite with validator (one line, same company) and rule fallback, TF-IDF retrieval with abstain, eval raw vs rewritten (hit@1 0.46 → 1.00) |
 | 48 | Python | [`day-48-python-trading-calendar`](./day-48-python-trading-calendar) — NYSE trading calendar + price-gap checker: holiday rules incl. Easter and observed shifts, T+N trading days, missing/closed-day/duplicate detection, CLI exit codes |
 | 49 | DE | [`day-49-de-freshness-volume-sla`](./day-49-de-freshness-volume-sla) — freshness + volume SLA monitor for Bronze/Silver/Gold: last Delta commit lag vs SLA, median/MAD robust z-score row-count anomalies, upstream-first checks (BLOCKED_UPSTREAM = one root-cause alert), results to market.ops.sla_checks, exit 2 fails the job |
+| 50 | AI | [`day-50-ai-mmr-diverse-retrieval`](./day-50-ai-mmr-diverse-retrieval) — MMR diverse retrieval for stock news: relevance vs redundancy lambda, near-duplicate collapse, eval distinct stories@3 1.33 → 2.67 |
+| 51 | Python | [`day-51-python-packaged-risk-cli`](./day-51-python-packaged-risk-cli) — pip-installable `stockrisk` CLI (pyproject, src layout, console script): returns, annualized vol, Sharpe, max drawdown with peak/trough/recovery, exit 2 on drawdown breach |
 
 Each day has code, tests, and a short README with a diagram.
-- [day-50-ai-mmr-diverse-retrieval](day-50-ai-mmr-diverse-retrieval): MMR diverse retrieval + duplicate collapse for stock news
