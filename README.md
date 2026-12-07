@@ -57,5 +57,6 @@ Small end-to-end builds, one per day, rotating:
 | 49 | DE | [`day-49-de-freshness-volume-sla`](./day-49-de-freshness-volume-sla) — freshness + volume SLA monitor for Bronze/Silver/Gold: last Delta commit lag vs SLA, median/MAD robust z-score row-count anomalies, upstream-first checks (BLOCKED_UPSTREAM = one root-cause alert), results to market.ops.sla_checks, exit 2 fails the job |
 | 50 | AI | [`day-50-ai-mmr-diverse-retrieval`](./day-50-ai-mmr-diverse-retrieval) — MMR diverse retrieval for stock news: relevance vs redundancy lambda, near-duplicate collapse, eval distinct stories@3 1.33 → 2.67 |
 | 51 | Python | [`day-51-python-packaged-risk-cli`](./day-51-python-packaged-risk-cli) — pip-installable `stockrisk` CLI (pyproject, src layout, console script): returns, annualized vol, Sharpe, max drawdown with peak/trough/recovery, exit 2 on drawdown breach |
+| 52 | DE | [`day-52-de-point-in-time-join`](./day-52-de-point-in-time-join) — point-in-time (as-of) join of prices to fundamentals on publish date (no future leakage), restatement versions, OK/STALE/MISSING, naive-join leakage report; PySpark job + Databricks SQL |
 
 Each day has code, tests, and a short README with a diagram.
