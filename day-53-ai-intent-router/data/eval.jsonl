@@ -1,0 +1,22 @@
+{"q":"what was AAPL closing price on Monday","route":"price_lookup"}
+{"q":"NVDA high and low last month","route":"price_lookup"}
+{"q":"volume traded for MSFT yesterday","route":"price_lookup"}
+{"q":"TSLA price history for 2024","route":"price_lookup"}
+{"q":"what is the 52 week low for AMZN","route":"price_lookup"}
+{"q":"news about AAPL iphone sales","route":"news_search"}
+{"q":"why is NVDA stock up headlines","route":"news_search"}
+{"q":"what are analysts saying about GOOG","route":"news_search"}
+{"q":"recent articles on TSLA recalls","route":"news_search"}
+{"q":"summarize the latest META news","route":"news_search"}
+{"q":"what is my return if I sell 10 shares","route":"portfolio_math"}
+{"q":"calculate my portfolio volatility","route":"portfolio_math"}
+{"q":"what percent of my holdings is AAPL","route":"portfolio_math"}
+{"q":"average cost of my MSFT shares","route":"portfolio_math"}
+{"q":"sharpe ratio of my holdings","route":"portfolio_math"}
+{"q":"write a poem about the ocean","route":"off_topic"}
+{"q":"weather tomorrow in Boulder","route":"off_topic"}
+{"q":"tell me a funny joke","route":"off_topic"}
+{"q":"recipe for pasta","route":"off_topic"}
+{"q":"who won the game last night","route":"off_topic"}
+{"q":"AAPL","route":"price_lookup"}
+{"q":"thoughts on the market","route":"news_search"}

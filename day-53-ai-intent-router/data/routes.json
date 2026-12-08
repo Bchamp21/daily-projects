@@ -1,0 +1,38 @@
+{
+  "price_lookup": [
+    "what did AAPL close at yesterday",
+    "show the closing price of MSFT last week",
+    "highest price of NVDA in 2025",
+    "daily volume for TSLA on Friday",
+    "open high low close for GOOG",
+    "price history of AMZN over the last 30 days",
+    "what was the 52 week high for META"
+  ],
+  "news_search": [
+    "why did AAPL stock drop today news",
+    "latest headlines about NVDA earnings",
+    "what are analysts saying about TSLA",
+    "any news on MSFT layoffs",
+    "summarize recent articles about AMZN",
+    "what happened with the META antitrust case",
+    "CEO comments in the GOOG earnings call"
+  ],
+  "portfolio_math": [
+    "what is my portfolio return if I hold 10 AAPL and 5 MSFT",
+    "calculate the weighted average cost of my shares",
+    "how much profit if I sell 20 shares at 150",
+    "compute the annualized volatility of my holdings",
+    "what percent of my portfolio is NVDA",
+    "rebalance to 60 40 how many shares to buy",
+    "sharpe ratio of my portfolio"
+  ],
+  "off_topic": [
+    "write me a poem about cats",
+    "what is the weather in Denver",
+    "best pizza recipe",
+    "who won the football game",
+    "translate hello into Spanish",
+    "tell me a joke",
+    "how do I fix my car brakes"
+  ]
+}

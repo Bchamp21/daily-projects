@@ -58,5 +58,5 @@ Small end-to-end builds, one per day, rotating:
 | 50 | AI | [`day-50-ai-mmr-diverse-retrieval`](./day-50-ai-mmr-diverse-retrieval) — MMR diverse retrieval for stock news: relevance vs redundancy lambda, near-duplicate collapse, eval distinct stories@3 1.33 → 2.67 |
 | 51 | Python | [`day-51-python-packaged-risk-cli`](./day-51-python-packaged-risk-cli) — pip-installable `stockrisk` CLI (pyproject, src layout, console script): returns, annualized vol, Sharpe, max drawdown with peak/trough/recovery, exit 2 on drawdown breach |
 | 52 | DE | [`day-52-de-point-in-time-join`](./day-52-de-point-in-time-join) — point-in-time (as-of) join of prices to fundamentals on publish date (no future leakage), restatement versions, OK/STALE/MISSING, naive-join leakage report; PySpark job + Databricks SQL |
-
+| 53 | AI | [`day-53-ai-intent-router`](./day-53-ai-intent-router) — semantic intent router for a stock assistant: TF-IDF 1-NN route scores (SQL / RAG / calculator / refuse), score + margin gate, optional Ollama tie-break limited to the top 2 labels with validation, clarify fallback, eval coverage/accuracy/confusion + margin sweep |
 Each day has code, tests, and a short README with a diagram.
