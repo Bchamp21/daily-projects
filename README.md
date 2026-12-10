@@ -60,5 +60,6 @@ Small end-to-end builds, one per day, rotating:
 | 52 | DE | [`day-52-de-point-in-time-join`](./day-52-de-point-in-time-join) — point-in-time (as-of) join of prices to fundamentals on publish date (no future leakage), restatement versions, OK/STALE/MISSING, naive-join leakage report; PySpark job + Databricks SQL |
 | 53 | AI | [`day-53-ai-intent-router`](./day-53-ai-intent-router) — semantic intent router for a stock assistant: TF-IDF 1-NN route scores (SQL / RAG / calculator / refuse), score + margin gate, optional Ollama tie-break limited to the top 2 labels with validation, clarify fallback, eval coverage/accuracy/confusion + margin sweep |
 | 54 | Python | [`day-54-python-atomic-export-manifest`](./day-54-python-atomic-export-manifest) — safe partitioned export: atomic writes (tmp + fsync + os.replace), SHA-256 manifest, _SUCCESS written last, verify CLI flags CORRUPT/MISSING/EXTRA/INCOMPLETE with exit codes |
+| 55 | DE | [`day-55-de-corporate-actions-adjust`](./day-55-de-corporate-actions-adjust) — split + dividend adjusted prices: backward factors (split 1/r, dividend 1-D/prior close), compounding via exp(sum(log)), rebuild from raw = idempotent, SUSPECT_SPLIT check for unrecorded splits, exit codes; PySpark job + Databricks SQL checks |
 
 Each day has code, tests, and a short README with a diagram.
