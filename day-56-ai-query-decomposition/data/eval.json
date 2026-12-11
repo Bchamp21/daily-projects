@@ -1,0 +1,51 @@
+[
+ {
+  "question": "Compare Apple and Microsoft gross margin",
+  "expected": [
+   "a1",
+   "m1"
+  ]
+ },
+ {
+  "question": "Nvidia vs Tesla guidance next quarter",
+  "expected": [
+   "n2",
+   "t2"
+  ]
+ },
+ {
+  "question": "Compare Amazon and Apple guidance",
+  "expected": [
+   "z2",
+   "a2"
+  ]
+ },
+ {
+  "question": "Tesla and Amazon margin",
+  "expected": [
+   "t1",
+   "z1"
+  ]
+ },
+ {
+  "question": "Microsoft, Amazon and Apple layoffs and job cuts",
+  "expected": [
+   "m3",
+   "z3"
+  ]
+ },
+ {
+  "question": "Apple, Nvidia and Tesla gross margin",
+  "expected": [
+   "a1",
+   "n1|n4|n5",
+   "t1"
+  ]
+ },
+ {
+  "question": "Nvidia gross margin",
+  "expected": [
+   "n1|n4|n5"
+  ]
+ }
+]

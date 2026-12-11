@@ -1,0 +1,2 @@
+pytest>=7
+# no other deps: TF-IDF is pure Python; Ollama is optional (stdlib urllib, env OLLAMA_HOST / OLLAMA_MODEL)
