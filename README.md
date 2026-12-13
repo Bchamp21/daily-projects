@@ -62,5 +62,6 @@ Small end-to-end builds, one per day, rotating:
 | 54 | Python | [`day-54-python-atomic-export-manifest`](./day-54-python-atomic-export-manifest) — safe partitioned export: atomic writes (tmp + fsync + os.replace), SHA-256 manifest, _SUCCESS written last, verify CLI flags CORRUPT/MISSING/EXTRA/INCOMPLETE with exit codes |
 | 55 | DE | [`day-55-de-corporate-actions-adjust`](./day-55-de-corporate-actions-adjust) — split + dividend adjusted prices: backward factors (split 1/r, dividend 1-D/prior close), compounding via exp(sum(log)), rebuild from raw = idempotent, SUSPECT_SPLIT check for unrecorded splits, exit codes; PySpark job + Databricks SQL checks |
 | 56 | AI | [`day-56-ai-query-decomposition`](./day-56-ai-query-decomposition) — query decomposition for multi-company questions: one sub-question per ticker (validated Ollama split or rule fallback), company+topic hit filter, round-robin merge at the same budget k, NO_EVIDENCE flag, eval recall@3 single 0.88 → decomposed 1.00 |
+| 57 | Python | [`day-57-python-streaming-top-movers`](./day-57-python-streaming-top-movers) — streaming top gainers/losers from a CSV of any size: lazy generators, one last close per ticker, bounded min-heaps (O(n log k), O(tickers + k) memory), duplicate/out-of-order + bad-row counts, exit 1 over bad-row threshold |
 
 Each day has code, tests, and a short README with a diagram.
