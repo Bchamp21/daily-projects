@@ -1,0 +1,50 @@
+[
+  {
+    "doc": "d1",
+    "summary": "Apple revenue rose about 4.9% to $85.8 billion; gross margin improved 0.9 points to 46.3%.",
+    "bad": []
+  },
+  {
+    "doc": "d1",
+    "summary": "Apple revenue was $88.5 billion and services hit $24.2 billion.",
+    "bad": [
+      "$88.5 billion"
+    ]
+  },
+  {
+    "doc": "d2",
+    "summary": "Microsoft revenue grew 15% to $64.7 billion, with Azure up 31%.",
+    "bad": [
+      "31%"
+    ]
+  },
+  {
+    "doc": "d2",
+    "summary": "Operating income was $27.9 billion and headcount reached 228,000.",
+    "bad": []
+  },
+  {
+    "doc": "d3",
+    "summary": "Nvidia data center revenue more than doubled to $26.3 billion, up 155%.",
+    "bad": []
+  },
+  {
+    "doc": "d3",
+    "summary": "Gross margin was 78.4% and the board approved a $60 billion buyback.",
+    "bad": [
+      "$60 billion"
+    ]
+  },
+  {
+    "doc": "d1",
+    "summary": "Apple returned $26 billion to shareholders, and gross margin was 46.8%.",
+    "bad": [
+      "46.8%"
+    ]
+  },
+  {
+    "doc": "d2",
+    "summary": "Revenue of $64.7 billion was up $8.5 billion.",
+    "bad": []
+  }
+]
