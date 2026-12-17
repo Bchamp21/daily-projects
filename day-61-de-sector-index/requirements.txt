@@ -1,0 +1,3 @@
+pytest>=7
+# Databricks job only (not needed for tests):
+# pyspark>=3.5
