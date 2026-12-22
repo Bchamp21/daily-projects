@@ -1,0 +1,110 @@
+[
+  {
+    "id": "d01",
+    "ticker": "AAPL",
+    "title": "AAPL Q3 iPhone revenue jumps 11% on Pro demand",
+    "text": "AAPL reported Q3 iPhone revenue rose 11% year over year as flagship Pro models led upgrades in North America."
+  },
+  {
+    "id": "d02",
+    "ticker": "MSFT",
+    "title": "MSFT cloud revenue grows; compares hardware cycle to AAPL iPhone",
+    "text": "MSFT posted strong cloud revenue growth while analysts noted hardware cycles like AAPL iPhone demand remain cyclical across tech."
+  },
+  {
+    "id": "d03",
+    "ticker": "NVDA",
+    "title": "NVDA Blackwell GPU shipments accelerate data center sales",
+    "text": "NVDA confirmed Blackwell GPU shipments ramped ahead of schedule, pushing data center sales to a new quarterly record."
+  },
+  {
+    "id": "d04",
+    "ticker": "AMD",
+    "title": "AMD targets data center GPU market led by NVDA Blackwell",
+    "text": "AMD unveiled new data center GPU benchmarks aimed at competing with NVDA Blackwell shipments later this year."
+  },
+  {
+    "id": "d05",
+    "ticker": "MSFT",
+    "title": "MSFT Azure operating margin dips on AI capex spend",
+    "text": "MSFT said Azure operating margin dipped 1.2 points this quarter due to higher AI data center capex spend."
+  },
+  {
+    "id": "d06",
+    "ticker": "AMZN",
+    "title": "AMZN AWS operating margin expands; rivals MSFT Azure capex",
+    "text": "AMZN reported AWS operating margin expansion even as cloud capex spend rose alongside rivals like MSFT Azure."
+  },
+  {
+    "id": "d07",
+    "ticker": "TSLA",
+    "title": "TSLA Megapack energy storage deployments double YoY",
+    "text": "TSLA deployed a record 9.4 GWh of Megapack energy storage, doubling output while auto deliveries were flat."
+  },
+  {
+    "id": "d08",
+    "ticker": "F",
+    "title": "F cuts EV battery orders; contrasts with TSLA energy storage",
+    "text": "Ford trimmed EV battery spending as auto demand cooled, contrasting with TSLA energy storage and Megapack growth."
+  },
+  {
+    "id": "d09",
+    "ticker": "GOOGL",
+    "title": "GOOGL Search ad revenue climbs 13% with AI Overviews",
+    "text": "GOOGL said Search ad revenue climbed 13% as AI Overviews boosted commercial query monetization."
+  },
+  {
+    "id": "d10",
+    "ticker": "META",
+    "title": "META ad revenue surges; watches GOOGL Search AI Overviews",
+    "text": "META posted faster Reels ad revenue growth while advertisers also tested GOOGL Search AI Overviews."
+  },
+  {
+    "id": "d11",
+    "ticker": "JPM",
+    "title": "JPM raises full-year net interest income guidance to $92B",
+    "text": "JPM raised full-year net interest income guidance to $92B after stronger deposit retention."
+  },
+  {
+    "id": "d12",
+    "ticker": "BAC",
+    "title": "BAC net interest income steady; trails JPM guidance raise",
+    "text": "BAC reported steady net interest income this quarter, trailing the higher full-year guidance from JPM."
+  },
+  {
+    "id": "d13",
+    "ticker": "AMZN",
+    "title": "AMZN same-day Prime delivery cuts retail fulfillment cost",
+    "text": "AMZN regionalized fulfillment hubs so same-day Prime delivery lowered per-unit shipping cost by 8%."
+  },
+  {
+    "id": "d14",
+    "ticker": "WMT",
+    "title": "WMT expands grocery delivery to challenge AMZN Prime",
+    "text": "WMT expanded store-based same-day delivery and cut fulfillment cost to challenge AMZN Prime retail share."
+  },
+  {
+    "id": "d15",
+    "ticker": "META",
+    "title": "META open-weight Llama downloads cross 600 million",
+    "text": "META announced open-weight Llama model downloads crossed 600 million across cloud enterprise partners."
+  },
+  {
+    "id": "d16",
+    "ticker": "GOOGL",
+    "title": "GOOGL updates Gemma weights in response to META Llama",
+    "text": "GOOGL released updated open-weight Gemma models for enterprise cloud partners competing with META Llama downloads."
+  },
+  {
+    "id": "d17",
+    "ticker": "NFLX",
+    "title": "NFLX ad-supported tier reaches 70M monthly active users",
+    "text": "NFLX grew its ad-supported streaming tier to 70 million monthly active users ahead of live sports broadcasts."
+  },
+  {
+    "id": "d18",
+    "ticker": "COST",
+    "title": "COST raises annual membership fee by $5 in US and Canada",
+    "text": "COST increased its Gold Star membership fee by $5 while renewal rates stayed above 92%."
+  }
+]

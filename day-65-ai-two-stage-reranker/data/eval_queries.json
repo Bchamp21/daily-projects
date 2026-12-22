@@ -1,0 +1,34 @@
+[
+  {
+    "query": "AAPL iPhone revenue growth",
+    "expected_id": "d01"
+  },
+  {
+    "query": "NVDA Blackwell data center GPU shipments",
+    "expected_id": "d03"
+  },
+  {
+    "query": "MSFT Azure operating margin capex",
+    "expected_id": "d05"
+  },
+  {
+    "query": "TSLA Megapack energy storage",
+    "expected_id": "d07"
+  },
+  {
+    "query": "GOOGL Search ad revenue AI Overviews",
+    "expected_id": "d09"
+  },
+  {
+    "query": "JPM net interest income guidance",
+    "expected_id": "d11"
+  },
+  {
+    "query": "AMZN same-day Prime delivery fulfillment cost",
+    "expected_id": "d13"
+  },
+  {
+    "query": "META open-weight Llama downloads",
+    "expected_id": "d15"
+  }
+]
