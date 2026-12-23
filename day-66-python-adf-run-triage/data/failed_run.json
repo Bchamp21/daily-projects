@@ -1,0 +1,71 @@
+{
+  "value": [
+    {
+      "activityName": "NotifyTeam",
+      "activityType": "WebActivity",
+      "status": "Failed",
+      "activityRunStart": "2026-12-22T08:02:20.1234567Z",
+      "activityRunEnd": "2026-12-22T08:02:25.1234567Z",
+      "error": {
+        "errorCode": "2108",
+        "message": "Request timed out"
+      }
+    },
+    {
+      "activityName": "SyncEachTable",
+      "activityType": "ForEach",
+      "status": "Failed",
+      "activityRunStart": "2026-12-22T08:00:30.1234567Z",
+      "activityRunEnd": "2026-12-22T08:02:15.1234567Z",
+      "error": {
+        "errorCode": "",
+        "message": "Activity failed because an inner activity failed"
+      }
+    },
+    {
+      "activityName": "RefreshGold",
+      "activityType": "DatabricksNotebook",
+      "status": "Skipped",
+      "activityRunStart": "2026-12-22T08:02:15.1234567Z",
+      "activityRunEnd": "2026-12-22T08:02:15.1234567Z"
+    },
+    {
+      "activityName": "CopyPrices",
+      "activityType": "Copy",
+      "status": "Failed",
+      "activityRunStart": "2026-12-22T08:00:35.1234567Z",
+      "activityRunEnd": "2026-12-22T08:02:10.1234567Z",
+      "iterationHash": "table-prices",
+      "error": {
+        "errorCode": "2200",
+        "message": "Invalid column name 'adj_close'"
+      }
+    },
+    {
+      "activityName": "CopyTickers",
+      "activityType": "Copy",
+      "status": "Succeeded",
+      "activityRunStart": "2026-12-22T08:00:35.1234567Z",
+      "activityRunEnd": "2026-12-22T08:01:00.1234567Z",
+      "iterationHash": "table-tickers"
+    },
+    {
+      "activityName": "GetWatermark",
+      "activityType": "Lookup",
+      "status": "Failed",
+      "activityRunStart": "2026-12-22T08:00:00.1234567Z",
+      "activityRunEnd": "2026-12-22T08:00:05.1234567Z",
+      "error": {
+        "errorCode": "2100",
+        "message": "Connection timeout"
+      }
+    },
+    {
+      "activityName": "GetWatermark",
+      "activityType": "Lookup",
+      "status": "Succeeded",
+      "activityRunStart": "2026-12-22T08:00:15.1234567Z",
+      "activityRunEnd": "2026-12-22T08:00:20.1234567Z"
+    }
+  ]
+}

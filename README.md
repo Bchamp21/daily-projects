@@ -72,4 +72,5 @@ Small end-to-end builds, one per day, rotating:
 
 | 64 | DE | [`day-64-de-drawdown-volatility`](./day-64-de-drawdown-volatility) — rolling volatility & max drawdown Gold: running peak, drawdown, days underwater, annualized STDDEV_SAMP warm-up NULL, dup-date dedupe, alert exit 2; PySpark + Databricks SQL + checks |
 | 65 | AI | [`day-65-ai-two-stage-reranker`](./day-65-ai-two-stage-reranker) — two-stage retrieval + reranker for stock news: fast TF-IDF top-6 recall -> cross-feature reranker (subject ticker, title coverage, bigrams, min-span proximity) + optional Ollama/Groq listwise LLM rerank with strict ID fallback; eval Hit@1 0.25 → 1.00, MRR@3 0.62 → 1.00, exit 2 gate |
+| 66 | Python | [`day-66-python-adf-run-triage`](./day-66-python-adf-run-triage) — find the first real failure in an Azure Data Factory run: keeps the last retry, looks inside ForEach/If wrappers, picks the earliest failure, suggests a first check; exit codes 0/1/2 |
 Each day has code, tests, and a short README with a diagram.
