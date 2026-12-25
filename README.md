@@ -74,5 +74,6 @@ Small end-to-end builds, one per day, rotating:
 | 65 | AI | [`day-65-ai-two-stage-reranker`](./day-65-ai-two-stage-reranker) — two-stage retrieval + reranker for stock news: fast TF-IDF top-6 recall -> cross-feature reranker (subject ticker, title coverage, bigrams, min-span proximity) + optional Ollama/Groq listwise LLM rerank with strict ID fallback; eval Hit@1 0.25 → 1.00, MRR@3 0.62 → 1.00, exit 2 gate |
 | 66 | Python | [`day-66-python-adf-run-triage`](./day-66-python-adf-run-triage) — find the first real failure in an Azure Data Factory run: keeps the last retry, looks inside ForEach/If wrappers, picks the earliest failure, suggests a first check; exit codes 0/1/2 |
 | 67 | DE | [`day-67-de-price-streaks`](./day-67-de-price-streaks) — up/down/flat price streaks Gold (gaps and islands): LAG + two ROW_NUMBERs, newest duplicate wins, one Databricks SQL file that also runs on local SQLite, 3 data checks |
+| 68 | AI | [`day-68-ai-agent-approval-gate`](./day-68-ai-agent-approval-gate) — AI agent that asks before it acts: reads run right away, reruns wait for human approval, approved calls run once from the saved request, offline rules or optional Ollama |
 
 Each day has code, tests, and a short README with a diagram.
