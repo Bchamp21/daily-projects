@@ -76,5 +76,6 @@ Small end-to-end builds, one per day, rotating:
 | 67 | DE | [`day-67-de-price-streaks`](./day-67-de-price-streaks) — up/down/flat price streaks Gold (gaps and islands): LAG + two ROW_NUMBERs, newest duplicate wins, one Databricks SQL file that also runs on local SQLite, 3 data checks |
 | 68 | AI | [`day-68-ai-agent-approval-gate`](./day-68-ai-agent-approval-gate) — AI agent that asks before it acts: reads run right away, reruns wait for human approval, approved calls run once from the saved request, offline rules or optional Ollama |
 | 69 | Python | [`day-69-python-resumable-api-copy`](./day-69-python-resumable-api-copy) — copy a paged API into SQLite and resume after a crash: next_cursor bookmark saved in the same transaction as the rows, upsert, page checks, repeated-cursor guard, built-in practice API |
+| 70 | DE | [`day-70-de-fill-missing-days`](./day-70-de-fill-missing-days) — find and fill missing price days: ticker x day grid + LEFT JOIN, running COUNT as fill group, last known price carried forward and marked with is_filled / days_old, 3 data checks |
 
 Each day has code, tests, and a short README with a diagram.
