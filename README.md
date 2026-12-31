@@ -80,5 +80,6 @@ Small end-to-end builds, one per day, rotating:
 | 71 | AI | [Near-duplicate news finder](day-71-ai-near-duplicate-news) |
 | 72 | Python | [Landing-zone file sorter](day-72-python-landing-zone-sorter) |
 | 73 | DE | [Monthly candles (Gold)](day-73-de-monthly-candles) |
+| 74 | AI | [Ticker entity linker](day-74-ai-ticker-entity-linker) |
 
 Each day has code, tests, and a short README with a diagram.
