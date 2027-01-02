@@ -82,5 +82,6 @@ Small end-to-end builds, one per day, rotating:
 | 73 | DE | [Monthly candles (Gold)](day-73-de-monthly-candles) |
 | 74 | AI | [Ticker entity linker](day-74-ai-ticker-entity-linker) |
 | 75 | Python | [SQL linter CLI](day-75-python-sql-linter) |
+| 76 | DE | [20-day breakout signals](day-76-de-breakout-signals) |
 
 Each day has code, tests, and a short README with a diagram.
